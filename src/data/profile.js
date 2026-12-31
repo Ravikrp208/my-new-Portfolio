@@ -72,6 +72,7 @@ export const FEATURED_PROJECTS = [
     category: 'Full Stack',
     year: '2026',
     status: 'Flagship Build',
+    poster: '/images/projects/poster-festpass.jpg',
     summary:
       'End-to-end college fest registration and QR-based food collection management system with a React 19 PWA, Express 5 API, PostgreSQL database, and Android Capacitor scanner app.',
     highlights: [
@@ -88,22 +89,23 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 'cab-services-tourist',
-    title: 'Cab Services Tourist',
+    title: 'Ladakh Taxi Wala — Cab Services',
     category: 'Full Stack',
     year: '2026',
-    status: 'Active on GitHub',
+    status: 'Live Website',
+    poster: '/images/projects/poster-ladakh-taxi.jpg',
     summary:
-      'Modern TypeScript travel and tourist cab booking platform designed for seamless route discovery, fleet showcases, and frictionless ride inquiries.',
+      'Live travel and tourist cab booking platform for Ladakh featuring curated tour packages, fleet showcases, destination guides, local driver highlights, and instant WhatsApp booking.',
     highlights: [
-      'Strongly typed TypeScript frontend architecture for reliable state flows',
-      'Tailored booking & tourist itinerary UI built for mobile-first travelers',
-      'Clean component modularity focused on speed and accessibility',
+      'Deployed live at ladakhtaxiwala.com with mobile-first responsive UX',
+      'Curated packages, fleet showcase & direct 24/7 WhatsApp booking flow',
+      'Strongly typed TypeScript & React architecture focused on speed',
     ],
     tech: ['TypeScript', 'React', 'Modern CSS', 'Responsive UI'],
     github: 'https://github.com/Ravikrp208/cab-services-Tourist',
-    live: null,
+    live: 'https://ladakhtaxiwala.com/',
     accent: 'from-[#2da63a]/25 via-[#103218]/25 to-transparent',
-    metrics: 'TypeScript · GitHub Repo',
+    metrics: 'Live · TypeScript',
   },
   {
     id: 'learn-devops',
@@ -111,6 +113,7 @@ export const FEATURED_PROJECTS = [
     category: 'DevOps & Cloud',
     year: '2026',
     status: 'Cloud Architecture',
+    poster: '/images/projects/poster-devops.jpg',
     summary:
       'Hands-on containerization and deployment repository covering Dockerfiles, multi-service Docker Compose stacks, CI/CD pipelines, and AWS ECR/ECS deployment workflows.',
     highlights: [
@@ -130,6 +133,7 @@ export const FEATURED_PROJECTS = [
     category: 'Backend & APIs',
     year: '2026',
     status: 'Core Repository',
+    poster: '/images/projects/poster-backend.jpg',
     summary:
       'Structured collection of Node.js & Express backend systems spanning REST API design, centralized error handling, JWT/bcrypt authentication, MongoDB CRUD, and banking workflows.',
     highlights: [
@@ -149,6 +153,7 @@ export const FEATURED_PROJECTS = [
     category: 'Full Stack',
     year: '2026',
     status: 'Live on Vercel',
+    poster: '/images/projects/poster-school-desk.jpg',
     summary:
       'Web-based school desk and academic administration platform built to streamline student workflows, records, and day-to-day classroom operations.',
     highlights: [
@@ -168,6 +173,7 @@ export const FEATURED_PROJECTS = [
     category: 'Full Stack',
     year: '2026',
     status: 'Live on Vercel',
+    poster: '/images/projects/poster-movies-hub.jpg',
     summary:
       'Interactive movie exploration platform for browsing trending releases, searching titles, and inspecting rich movie details with smooth responsive UI.',
     highlights: [
@@ -187,6 +193,7 @@ export const FEATURED_PROJECTS = [
     category: 'Backend & APIs',
     year: '2025',
     status: 'Live on Vercel',
+    poster: '/images/projects/poster-tech-blog.jpg',
     summary:
       'Personal technical blog where Ravi shares development notes, web engineering guides, and practical lessons learned across full-stack projects.',
     highlights: [
@@ -206,6 +213,7 @@ export const FEATURED_PROJECTS = [
     category: 'DSA & Learning',
     year: '2026',
     status: 'Continuous Practice',
+    poster: '/images/projects/poster-dsa-lab.jpg',
     summary:
       'Dedicated algorithm and data-structure practice repositories in both Java and C — strengthening core computer science intuition alongside daily coding discipline.',
     highlights: [
@@ -310,10 +318,10 @@ export const FALLBACK_REPOS = [
   {
     id: 8,
     name: 'cab-services-Tourist',
-    description: 'TypeScript tourist cab booking and travel platform.',
+    description: 'Ladakh Taxi Wala — TypeScript tourist cab booking and travel platform.',
     language: 'TypeScript',
     html_url: 'https://github.com/Ravikrp208/cab-services-Tourist',
-    homepage: null,
+    homepage: 'https://ladakhtaxiwala.com/',
     stargazers_count: 0,
     forks_count: 0,
     updated_at: '2026-05-26T18:12:49Z',
